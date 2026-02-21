@@ -1,1 +1,1 @@
-print("Estoy arrancando mi camino a los 40 libre")
+print("Jubilacion a los 40 aqui voy")
